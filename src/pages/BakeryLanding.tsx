@@ -19,6 +19,49 @@ const BakeryLanding: React.FC = () => {
         </p>
       </section>
 
+      {/* Gallery Section */}
+      <section className="max-w-4xl w-full mb-12">
+        <h2 className="text-4xl font-semibold text-center text-pink-700 mb-6">Our Creations</h2>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {/* Image 1 */}
+          <div className="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-500 hover:scale-105">
+            <img
+              src="https://via.placeholder.com/300x200/FFC0CB/FFFFFF?text=Delicious+Cake"
+              alt="Delicious Cake"
+              className="w-full h-48 object-cover"
+            />
+            <div className="p-4">
+              <h3 className="text-xl font-bold text-pink-600 mb-2">Custom Cakes</h3>
+              <p className="text-gray-700 text-sm">Beautifully decorated cakes for any celebration.</p>
+            </div>
+          </div>
+          {/* Image 2 */}
+          <div className="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-500 hover:scale-105">
+            <img
+              src="https://via.placeholder.com/300x200/DDA0DD/FFFFFF?text=Fresh+Pastries"
+              alt="Fresh Pastries"
+              className="w-full h-48 object-cover"
+            />
+            <div className="p-4">
+              <h3 className="text-xl font-bold text-pink-600 mb-2">Artisan Pastries</h3>
+              <p className="text-gray-700 text-sm">A delightful assortment of sweet and savory pastries.</p>
+            </div>
+          </div>
+          {/* Image 3 */}
+          <div className="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-500 hover:scale-105">
+            <img
+              src="https://via.placeholder.com/300x200/E6E6FA/FFFFFF?text=Crusty+Bread"
+              alt="Crusty Bread"
+              className="w-full h-48 object-cover"
+            />
+            <div className="p-4">
+              <h3 className="text-xl font-bold text-pink-600 mb-2">Fresh Breads</h3>
+              <p className="text-gray-700 text-sm">Handcrafted breads with the perfect crust and crumb.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="w-full grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
         <div className="bg-white bg-opacity-70 rounded-lg shadow-md p-6 text-center transform transition duration-500 hover:scale-105">
           <h3 className="text-2xl font-bold text-pink-600 mb-3">Cakes</h3>
