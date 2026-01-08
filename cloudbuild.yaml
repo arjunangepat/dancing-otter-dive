@@ -1,0 +1,8 @@
+# scalix-managed: true
+
+steps:
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['build', '-t', 'gcr.io/$PROJECT_ID/scalix-app:$COMMIT_SHA', '.']
+
+images:
+  - 'gcr.io/$PROJECT_ID/scalix-app:$COMMIT_SHA'
