@@ -26,7 +26,7 @@ const BakeryLanding: React.FC = () => {
           {/* Image 1 */}
           <div className="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-500 hover:scale-105">
             <img
-              src="https://via.placeholder.com/300x200/FFC0CB/FFFFFF?text=Delicious+Cake"
+              src="https://images.unsplash.com/photo-1570901217061-b704726935b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
               alt="Delicious Cake"
               className="w-full h-48 object-cover"
             />
@@ -38,7 +38,7 @@ const BakeryLanding: React.FC = () => {
           {/* Image 2 */}
           <div className="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-500 hover:scale-105">
             <img
-              src="https://via.placeholder.com/300x200/DDA0DD/FFFFFF?text=Fresh+Pastries"
+              src="https://images.unsplash.com/photo-1513792817415-f1a206557985?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
               alt="Fresh Pastries"
               className="w-full h-48 object-cover"
             />
@@ -50,7 +50,7 @@ const BakeryLanding: React.FC = () => {
           {/* Image 3 */}
           <div className="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-500 hover:scale-105">
             <img
-              src="https://via.placeholder.com/300x200/E6E6FA/FFFFFF?text=Crusty+Bread"
+              src="https://images.unsplash.com/photo-1505460826486-f32878694870?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
               alt="Crusty Bread"
               className="w-full h-48 object-cover"
             />
